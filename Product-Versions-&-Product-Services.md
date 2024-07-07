@@ -74,7 +74,7 @@ Belden, Thomas; Belden, Marva (1962). The Lengthening Shadow: The Life of Thomas
 
 ** Biles, George E. (January 1, 1993).** 
 
-> "John henry patterson's contributions to industrial welfare". _International Journal of Public Administration. 16 (5): 627–647. doi:10.1080/01900699308524815. ISSN 0190-0692._
+> "John Henry Patterson's contributions to industrial welfare". _International Journal of Public Administration. 16 (5): 627–647. doi:10.1080/01900699308524815. ISSN 0190-0692._
  
 _**Bulletin of the United States Bureau of Labor Statistics. U.S. Government Printing Office. 1913. Archived from the original on December 24, 2021. Retrieved October 23, 2020.**_
 
@@ -204,7 +204,7 @@ _hurstvillemuseumgallery (January 12, 2019)._
 
 **Radomir, Ralev.** 
 
-> "ATM producer NCR to start building campus in Serbia in April - PM Brnabic". _SeeNews. Retrieved December 16, 2023._
+> "ATM producer NCR to start building a campus in Serbia in April - PM Brnabic". _SeeNews. Retrieved December 16, 2023._
  
 **Emily Bary,** 
 
