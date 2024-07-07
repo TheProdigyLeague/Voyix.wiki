@@ -8,6 +8,6 @@ Later on, finding Dayton Engineering Laboratories & Co. Later becoming Delco Ele
 
 ## 1913
 
-This companies market was so massive, shareholders were the dominating force. Eventually, prosecutions were inevitable. Sherman Antitrust Act of 1890 was installed. The ruling was unanimous, and Chief Executives appealed, avoided, and promulgated the supreme court's strictures.
+This company's market was so massive, shareholders were the dominating force. Eventually, prosecutions were inevitable. The Sherman Antitrust Act of 1890 was installed. The ruling was unanimous, and Chief Executives appealed, avoided, and promulgated the supreme court's strictures.
 
 ![Delco](https://tse1.mm.bing.net/th/id/OIP.bV4Y4liRTXWhrLazDPLc0QHaHa?pid=Api) 
