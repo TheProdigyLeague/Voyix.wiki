@@ -16,7 +16,7 @@ All of these questions will be answered. Thanks to AT&T's Global Information Sol
 
 ### Have you ever worked in retail?
 
-Well, you can thank David Wilkinson for that. For it all started in Atlanta, Georgia.
+Well, you can thank David Wilkinson for that. It all started in Atlanta, Georgia.
 
 ![Dwilkinson](https://tse3.mm.bing.net/th/id/OIP.J11q5kDFhMiq0cofV4WJlgHaHa?pid=Api)
 _NCR productions_
