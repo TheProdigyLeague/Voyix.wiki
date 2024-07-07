@@ -2,7 +2,7 @@
 
 # Augsburg, Germany, 1982
 
-NCR has infiltrated the open systems infrastructure. Which basically means, the tower edifice UNIX based electro-magnetic satellite radio-wave TOWER architect-net 16/32. This was a success, over 100,000 units were sold. Establishing application interface IDE's micro-chipping data sets and manipulating market focus. With this tenacity, the 5000-series systems was Motorola. Specifically 68k CPU with NCR integrated support with proprietary transaction processing TMX institute system, mainly used by accounting hedge firms. Again, philanthropic venture enterprises mass produce manufacturing product lines which, as humanity first saw, offered grade-a directly owned sales channels as early as the 1900's. But, was formally added as company structure in March 1981.
+NCR has infiltrated the open systems infrastructure. Which basically means, the tower edifice UNIX based electro-magnetic satellite radio-wave TOWER architect-net 16/32. This was a success, over 100,000 units were sold. Establishing application interface IDE's micro-chipping data sets and manipulating market focus. With this tenacity, the 5000-series system was Motorola. Specifically 68k CPU with NCR integrated support with proprietary transaction processing TMX institute system, mainly used by accounting hedge firms. Again, philanthropic venture enterprises mass produce manufacturing product lines which, as humanity first saw, offered grade-a directly owned sales channels as early as the 1900's. But, was formally added as company structure in March 1981.
 
 ![modem](http://www.tamayatech.com/ProductImages/N/NCR-32723600.jpg)
 
@@ -10,7 +10,7 @@ NCR has infiltrated the open systems infrastructure. Which basically means, the 
 
 **Spearheading this partition as OEM NCR** branch division's design, sales, revenue, market, and most important of them all, NCR's Tower Family. ©️ ®️ ™️ NCR's senior superintendents were key in this endeavor. Reselling industry vet's and political positions within policy terms with fledgling op's and worker unit's. Not answerable to the traditional industry commissioner's within corporate offices. 
 
-## 'Ephiphianist', 'Paradigmic', 'Shifttationist'
+## 'Ephiphianist', 'Paradigmatic', 'Shifttationist'
 
 Assiduity from such proprietary mini-computational software devices brought in from reseller divisionary market perseverance head Roger Nielsen (Executive Data General), Robert Hahn, Dan Kiegler (Executive Data-point Marketing), marketing managers, Director's of Field Sales, Dave Lang (Executive DEC reseller Marketing Director & Salesperson) along with other key-critical infrastructure analysts and finance contributors at the top corporate level. Hiring complementary and contemporary organization primer's made up of non-diligent DEC firms like Wang.
 
@@ -38,6 +38,6 @@ _Mainframe page mode terminal integrated with latest industry standard hardware 
 
 #### Numeric Calculator
 
-**NCR Models** 3000 class 3434 computer. Once the 90's came around, introductions to Systems 3000's on multi-level family of branched indexing computers distributed from Intel as a 386 - 486 dual CPU. The Majority of which, ranged from 3000 utilities as IBM's micro channel architecture. The alternative being ISA utilizing SCSI peripherals parallel to serial porting interfaces. This resulted in premium product pricing. The 3600 business boomed throughout the NCR subsidiary application with calculated decimal point operating information systems. 🤓 
+**NCR Models** 3000 class 3434 computer. Once the 90's came around, introductions to Systems 3000's on a multi-level family of branched indexing computers distributed from Intel as a 386 - 486 dual CPU. The Majority of which, ranged from 3000 utilities as IBM's micro channel architecture. The alternative being ISA utilizing SCSI peripherals parallel to serial porting interfaces. This resulted in premium product pricing. The 3600 business boomed throughout the NCR subsidiary application with calculated decimal point operating information systems. 🤓 
 
 ![IDPS](https://www.researchgate.net/profile/Karen_Scarfone/publication/329973514/figure/fig4/AS:708956229996544@1546039745283/1-Host-Based-IDPS-Agent-Deployment-Architecture-Example.jpg)
